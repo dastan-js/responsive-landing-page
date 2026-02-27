@@ -1,0 +1,501 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    font-family : 'Roboto', arial, sans-serif;
+
+}
+body 
+{
+    width: 100%;
+    
+   
+}
+.container {
+    max-width: 1207px;
+    width: 100%;
+    margin: 0 auto;
+  
+    
+}
+
+                  /* BOX */
+
+
+.box {
+    width: 100%;
+    min-height: 100vh;
+    background-image: url("./../images/backgtound.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+  
+
+}
+
+header {
+    width: 100%;
+    display: flex;
+    gap: 30px;
+    justify-content: space-between;
+}
+.nav {
+    width: 100%;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 20px;
+    align-items: center;
+    min-width: 0;
+    flex-wrap: wrap;
+    
+}
+
+.nav-trial {
+    display: flex;
+    width: 80%;
+   
+   
+}
+.nav a {
+    color: #FFFF;
+    font-size: 16px;
+    font-weight: normal;
+    text-decoration: none;
+}
+
+.promo {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+
+
+.text {
+    width: 100%;
+    height: 339px;
+    margin-top: 200px;
+    text-align: center;
+}
+.text p {
+    color: #FFFFFF;
+    font-size: 36px;
+    letter-spacing: 2%;
+}
+.text h1 {
+    color: #FFFFFF;
+    font-size: 90px;
+    font-weight: bold;
+    letter-spacing: 4%;
+    margin-bottom: 0px;
+}
+.text span {
+    color: #FFFFFF90;
+    font-size: 22px;
+    letter-spacing: 0%;
+}
+.link-btn {
+   position: relative;
+    align-items: center;
+    width: 243px;
+    height: 78px;
+    background-color: #64AA28;
+    margin: 0 auto;
+    border-radius: 50px;
+    display: flex;
+    margin-bottom: 20%;
+    
+    
+}
+.link-btn a {
+    text-decoration: none;
+    color: #FFFFFF;
+    font-size: 20px;
+    text-align: center;
+    margin-top: 50px;
+    position: absolute;
+    left: 30%;
+    top: -30%;
+}
+
+
+            /* BOX */
+
+section {
+   
+    width: 100%;
+}
+section .container {
+    max-width: 1207px;
+    width: 100%;
+    margin: 0 auto;
+    height: 100%;
+  
+}
+.title-box {
+    width: 100%;
+    text-align: center;
+    margin-top: 73px;
+}
+.title-box h2 {
+    font-size: 36px;
+    letter-spacing: 2%;
+    color: #253d32;
+}
+.content-box {
+  width: 100%;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 57px;
+    flex-wrap: wrap;
+    
+}
+.ech-box {
+    width: 229.97px;
+    
+}
+.ech-box h3 {
+    font-size: 24px;
+}
+.ech-box p {
+    font-size: 18px;
+    color: #78847d;
+    line-height: 32px;
+    
+}
+.partners {
+   
+    width: 100%;
+   
+    background-color: #2D483A;
+    align-items: center;
+}
+.partners .container {
+    max-width: 1207px;
+    width: 100%;
+
+}
+
+.partners-box {
+    padding: 40px 0; 
+    width: 100%;
+    display: flex;
+    flex-direction: row;   
+    flex-wrap: wrap;       
+    gap: 20px;             
+    justify-content: space-around; 
+    margin-top: 52px;
+}
+
+.logotips {
+    width: 123px;
+    height: 32px;
+    
+}
+.logotips img {
+    width: 123px;
+    height: 32px;
+}
+footer {
+    height: auto;
+    width: 100%;
+}
+footer .container {
+    max-width: 1207px;
+    width: 100%;
+    height: 100%;
+    margin-top: 55px;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.first-box {
+   max-width: 1207px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+.markethink {
+    width: 100%;
+   
+    position: relative;
+
+}
+.markethink::after {
+    content: url("..//images/markethink.png");
+    position: absolute;
+    left: 12%;
+    top: 3%;
+}
+.markethink p {
+    font-size: 20px;
+    line-height: 34px;
+    color: #78847D;
+}
+.social-media {
+    width: 168px;
+    height: 40px;
+    display: flex;
+    margin-top: 30px;
+    justify-content: space-between;
+}
+.footer-boxes {
+    max-width: 1207px;
+    width: 100%;
+   
+    display: flex;
+    justify-content: space-around;
+    padding-bottom: 50px;
+
+}
+
+.menu {
+
+    width: 30%;
+}
+.menu h4 {
+    font-size: 24px;
+    font-weight: bold;
+    line-height: 34px;
+    color: #253D32;
+    margin-top: 0px;
+
+}
+
+
+ .menu p {
+    font-size: 16px;
+    line-height: 34px;
+    color: #78847D;
+ }
+
+ .Services h4 {
+    font-size: 24px;
+    font-weight: bold;
+    line-height: 34px;
+    color: #253D32;
+     margin-top: 0px;
+ }
+
+ .Services p {
+    font-size: 16px;
+    line-height: 34px;
+    color: #78847D;
+ }
+
+ .Company h4 {
+    font-size: 24px;
+    font-weight: bold;
+    line-height: 34px;
+    color: #253D32;
+     margin-top: 0px;
+ }
+
+ .Company p {
+    font-size: 16px;
+    line-height: 34px;
+    color: #78847D;
+ }
+
+ .line {
+    width: 100%;
+    border: 1px solid #14183E26;
+ }
+ .finish {
+    width: 100%;
+    text-align: center;
+    margin-top: 50px;
+ }
+ .finish span {
+    font-size: 16px;
+    line-height: 34px;
+    color: #78847D;
+    
+ }
+ 
+
+@media (max-width: 1200px){ 
+   
+    .container {
+    padding: 0 20px;
+   }
+   }
+   
+   @media (max-width: 1200px){ 
+   
+    header{
+  margin-top: 16px;
+  flex-direction: column;
+  align-items: center;
+}
+   }
+   
+@media (max-width: 1200px) {
+ 
+    .box {
+  display: flex;
+  flex-direction: column;
+}
+
+.nav-trial {
+    display: flex;
+    justify-content: space-between;
+}
+.free-trial {
+    width: 100px;
+}
+.nav {
+    width: 100%;
+     justify-content: space-around;
+}
+}
+
+@media (min-width: 320px) and (max-width: 550px) {
+
+    .promo {
+
+        gap: 50px;
+    }
+
+
+.text{
+  margin-top: 0;
+  height: auto;
+  padding-top: 80px;
+} 
+.text h1 {
+
+font-size: 40px;
+margin-bottom: 20px;
+    
+}
+.text p {
+    font-size: 27px;
+}
+.text span {
+    font-size: 15px;
+    
+}
+
+}
+
+@media (min-width: 320px) and (max-width: 550px) {
+ 
+    .content-box {
+
+    justify-content: center;
+    
+    gap: 30px;
+
+    
+}
+.content-box img {
+        padding: 5px 75px;
+    }
+    
+    .ech-box h3 {
+        font-size: 20px;
+         text-align: center;
+    }
+
+    .ech-box p {
+    text-align: center;
+    font-size: 15px;
+}
+}
+
+
+
+@media (min-width: 550px) and (max-width: 1200px) {
+    
+    .content-box {
+        gap: 5px;
+        justify-content: center;
+        
+    }
+    .content-box img {
+        padding: 5px 75px;
+       
+       
+    }
+    .ech-box h3 {
+        font-size: 20px;
+         text-align: center;
+    }
+
+
+.ech-box p {
+    text-align: center;
+    font-size: 15px;
+}
+
+
+.link-btn {
+    margin-top: 40px;
+}
+
+}
+
+@media (min-width: 550px) and (max-width: 1200px) {
+
+    .text h1 {
+
+        font-size: 60px;
+        
+    
+}
+   
+}
+
+@media (min-width: 320px) and (max-width: 550px) {
+
+    .footer-boxes {
+        width: 100%;
+    padding-top: 20px;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+
+}
+
+.first-box {
+    flex-direction: column;
+}
+.menu {
+    width: 45%;
+}
+.footer-boxes h4 {
+    font-size: 20px;
+}
+
+}
+
+@media (min-width: 550px) and (max-width: 1200px) {
+   .first-box {
+    flex-direction: column;
+    gap: 20px;
+
+} 
+.menu {
+    width: 20%;
+   
+}
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
